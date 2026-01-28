@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MovieApp</string>
+    <string name="todo">TODO</string>
+    <string name="center_action">Center Action</string>
+    <string name="toggle_confirm_password_visibility">Toggle confirm password visibility</string>
+    <string name="toggle_new_password_visibility">Toggle new password visibility</string>
+    <string name="toggle_old_password_visibility">Toggle old password visibility</string>
+</resources>
